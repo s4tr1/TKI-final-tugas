@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.35
+sentence-transformers>=2.7
+torch
+rank_bm25
+PySastrawi
+pandas
+numpy
